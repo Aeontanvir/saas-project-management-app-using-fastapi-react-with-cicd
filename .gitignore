@@ -7,9 +7,11 @@ Thumbs.db
 # ===== Secrets / env files =====
 # Environment variable files (do NOT commit)
 .env
-.env.*
-.env.local
-*.local
+*.env
+!.env.example
+!*.env.example
+!backend/.env.example
+!frontend/.env.example
 
 # ===== Python =====
 # Byte-compiled / optimized / DLL files
