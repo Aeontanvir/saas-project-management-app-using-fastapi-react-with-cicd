@@ -12,7 +12,7 @@ class Config:
 
     FRONTEND_URL: str = os.getenv("FRONTEND_URL", "")
 
-    FREE_TIER_MEMBERSHIP_LIMIT: int = 2
+    FREE_TIER_LIMIT: int = 2
     PRO_TIER_MEMBERSHIP_LIMIT: int = 0  # 0 indicates unlimited members
 
 
